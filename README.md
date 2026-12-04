@@ -28,7 +28,7 @@ python -m pip install --upgrade pip
 ```
 ### 3. Install securegit
 ```bash
-python3 -m pip install securegit-0.3.0-py3-none-any.whl
+python3 -m pip install securegit-0.7.0-py3-none-any.whl
 ```
 
 ### 4. Set the local Git username
